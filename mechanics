@@ -1,0 +1,160 @@
+{
+  "drivers": [
+    {
+      "id": "1",
+      "name": "Alejandro Martinez",
+      "car": "Honda CR-V",
+      "rating": 4.9,
+      "trips": 2148,
+      "price": 12000,
+      "eta": "6 min away",
+      "vehicle": "Ford Explorer",
+      "vehicleType": "SUV",
+      "vehicleDetails": "Ford Explorer - Midnight Blue",
+      "plate": "LPN-5678",
+      "languages": "English, Spanish",
+      "memberSince": "August 2018",
+      "image": "../assets/images/vendors/profilepic1.jpg",
+      "reviews": [
+        {
+          "rating": 5,
+          "title": "Excellent Service",
+          "body": "Alejandro was incredibly professional and arrived right on time. His car was spotless and he drove very safely.",
+          "author": "Sarah J."
+        },
+        {
+          "rating": 5,
+          "title": "Great Experience",
+          "body": "Super friendly and helpful. Even assisted with my luggage. Highly recommend!",
+          "author": "Daniel R."
+        },
+        {
+          "rating": 4,
+          "title": "Smooth Ride",
+          "body": "Ride was very smooth. Only minor delay due to traffic, but overall great.",
+          "author": "Laura M."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Samantha J.",
+      "car": "Honda CR-V",
+      "rating": 4.9,
+      "trips": 2148,
+      "price": 8000,
+      "eta": "5 min away",
+      "vehicle": "Ford Explorer",
+      "vehicleType": "SUV",
+      "vehicleDetails": "Ford Explorer - Midnight Blue",
+      "plate": "LPN-5678",
+      "languages": "English, Spanish",
+      "memberSince": "August 2018",
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAdMl-fU7YRc3ob6-4Qq48OnM8dC-ruNOkJCnH_D07o1eAvKPHQ8kV1UA9GVGaW2hC5Jy9JbacFQIBF00W9VjdY67e4oz4CDaSl43kXDMPXGwT5XKJyaA-xCp5W1kMkKMCI-JILourhBUO93xdKAomkGaXoiHFh5qWhEkzYZR4vtm6-0nk3lidZ4pAhBwcQsnekRMJuG6IB25p383KU5hbmyP0O_TnAKQo8zx-QdFHUwXw-DYNaci6jHDr9hafp6oXsRlvNEYvNTpk",
+      "reviews": [
+        {
+          "rating": 5,
+          "title": "Very Polite Driver",
+          "body": "Jacob was very polite and kept great conversation without being intrusive.",
+          "author": "Melissa K."
+        },
+        {
+          "rating": 4,
+          "title": "Nice Ride",
+          "body": "Comfortable car and clean interior. Would ride again.",
+          "author": "Albert D."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Alex R.",
+      "car": "Toyota Camry",
+      "trips": 2148,
+      "rating": 4.8,
+      "price": 25.5,
+      "eta": "8 min away",
+      "vehicle": "Ford Explorer",
+      "vehicleType": "SUV",
+      "vehicleDetails": "Ford Explorer - Midnight Blue",
+      "plate": "LPN-5678",
+      "languages": "English, Spanish",
+      "memberSince": "August 2018",
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAtv3PKKJi04Rp3PCwRyABQf_8YRdJs0Hdst4x7oLwnn8ZzK63h-ZGt0vuPLF8BgkHxC8qdSAtVwat_0Cm1hR7NhJzZaSTHzre-rJBWan70E-kRZWVW5C_w-B0L1w0XU75jCBxpdKtmfACGedIob9zn9vA9OOJ9RduMK7ZFzuK9ip9_pzrk3a93BOUdvx9FdAGOAhGAUCUxwkejbwfZBTwRx6DgQLGixuCMKIyYnFxrxMU2Ja9_n5kb7qF3E1pFNZxfhtTETGqcTUA",
+      "reviews": [
+        {
+          "rating": 5,
+          "title": "Very Polite Driver",
+          "body": "Jacob was very polite and kept great conversation without being intrusive.",
+          "author": "Melissa K."
+        },
+        {
+          "rating": 4,
+          "title": "Nice Ride",
+          "body": "Comfortable car and clean interior. Would ride again.",
+          "author": "Albert D."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Michael B.",
+      "car": "Mercedes-Benz S-Class",
+      "rating": 5.0,
+      "trips": 2148,
+      "price": 45.0,
+      "eta": "12 min away",
+      "vehicle": "Ford Explorer",
+      "vehicleType": "SUV",
+      "vehicleDetails": "Ford Explorer - Midnight Blue",
+      "plate": "LPN-5678",
+      "languages": "English, Spanish",
+      "memberSince": "August 2018",
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBSvASrQ_oS7AAMVgjNKyBv7iIvsnqDtDoFjbUimlGKcyv978Eu_katebMal-Y7nEkbra0vvf5FUo7GuZQbgHyUMykOy3Zipw2YWInAfE7VCfp4deNjMcLyXZWOhuSpCqk6hAoF5wqu5t3YQohZtf5oLor0TOGSzciHiDFms-Nge3L29hADDQa-D1ASkHe1fSSCUPDAlWlmO88G_v77SojsdAt9tiMenBKLembAsdA5YtCc_YYt3AXEr7neu2yOfaSwDT1mgqTjnqA",
+      "reviews": [
+        {
+          "rating": 5,
+          "title": "Very Polite Driver",
+          "body": "Jacob was very polite and kept great conversation without being intrusive.",
+          "author": "Melissa K."
+        },
+        {
+          "rating": 4,
+          "title": "Nice Ride",
+          "body": "Comfortable car and clean interior. Would ride again.",
+          "author": "Albert D."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Jacob Jones",
+      "car": "Mercedes-Benz S-Class",
+      "rating": 4.8,
+      "trips": 1893,
+      "vehicleType": "Sedan",
+      "vehicleDetails": "Toyota Camry - Silver",
+      "vehicle": "Toyota Camry",
+      "plate": "GHI 456",
+      "languages": "English",
+      "memberSince": "May 2020",
+      "image": "https://randomuser.me/api/portraits/men/32.jpg",
+      "price": 15,
+      "eta": "6 mins",
+      "reviews": [
+        {
+          "rating": 5,
+          "title": "Very Polite Driver",
+          "body": "Jacob was very polite and kept great conversation without being intrusive.",
+          "author": "Melissa K."
+        },
+        {
+          "rating": 4,
+          "title": "Nice Ride",
+          "body": "Comfortable car and clean interior. Would ride again.",
+          "author": "Albert D."
+        }
+      ]
+    }
+  ]
+}
